@@ -1,0 +1,30 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
+    "section": "",
+    "text": "About this site\n\n1 + 1\n\n[1] 2"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "test_website",
+    "section": "",
+    "text": "This is a Quarto website.\nTo learn more about Quarto websites visit https://quarto.org/docs/websites."
+  },
+  {
+    "objectID": "index.html#what-youll-find-here",
+    "href": "index.html#what-youll-find-here",
+    "title": "test_website",
+    "section": "🔍 What You’ll Find Here",
+    "text": "🔍 What You’ll Find Here\n\n📊 Data visualizations from student and instructor surveys\n🧠 Reflections on tool effectiveness and engagement\n🎨 Creative resources for team-building and reporting"
+  },
+  {
+    "objectID": "index.html#sample-plot-engagement-over-time",
+    "href": "index.html#sample-plot-engagement-over-time",
+    "title": "test_website",
+    "section": "📈 Sample Plot: Engagement Over Time",
+    "text": "📈 Sample Plot: Engagement Over Time\n\n\nWarning: Using `size` aesthetic for lines was deprecated in ggplot2 3.4.0.\nℹ Please use `linewidth` instead."
+  }
+]
