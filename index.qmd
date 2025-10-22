@@ -1,0 +1,36 @@
+---
+title: "test_website"
+---
+
+This is a Quarto website.
+
+To learn more about Quarto websites visit <https://quarto.org/docs/websites>.
+
+
+# 👋 Hello and Welcome!
+
+This site shares insights from our latest educational tool pilot, including feedback trends, visualizations, and playful engagement ideas.
+
+## 🔍 What You'll Find Here
+
+- 📊 Data visualizations from student and instructor surveys
+- 🧠 Reflections on tool effectiveness and engagement
+- 🎨 Creative resources for team-building and reporting
+
+## 📈 Sample Plot: Engagement Over Time
+
+```{r sampel plot, echo=FALSE, message=FALSE}
+library(ggplot2)
+data <- data.frame(
+  Week = 1:6,
+  Engagement = c(72, 85, 90, 88, 93, 95)
+)
+
+ggplot(data, aes(x = Week, y = Engagement)) +
+  geom_line(color = "#2C3E50", size = 1.2) +
+  geom_point(color = "#E74C3C", size = 3) +
+  labs(title = "Student Engagement Over Time",
+       x = "Week",
+       y = "Engagement Score") +
+  theme_minimal()
+```

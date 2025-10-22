@@ -1,0 +1,17 @@
+{
+  "hash": "12b533706c20788babaafacc2e5667b9",
+  "result": {
+    "engine": "knitr",
+    "markdown": "---\ntitle: \"test_website\"\n---\n\nThis is a Quarto website.\n\nTo learn more about Quarto websites visit <https://quarto.org/docs/websites>.\n\n\n# 👋 Hello and Welcome!\n\nThis site shares insights from our latest educational tool pilot, including feedback trends, visualizations, and playful engagement ideas.\n\n## 🔍 What You'll Find Here\n\n- 📊 Data visualizations from student and instructor surveys\n- 🧠 Reflections on tool effectiveness and engagement\n- 🎨 Creative resources for team-building and reporting\n\n## 📈 Sample Plot: Engagement Over Time\n\n\n::: {.cell}\n::: {.cell-output .cell-output-stderr}\n\n```\nWarning: Using `size` aesthetic for lines was deprecated in ggplot2 3.4.0.\nℹ Please use `linewidth` instead.\n```\n\n\n:::\n\n::: {.cell-output-display}\n![](index_files/figure-html/sampel plot-1.png){width=672}\n:::\n:::\n",
+    "supporting": [
+      "index_files"
+    ],
+    "filters": [
+      "rmarkdown/pagebreak.lua"
+    ],
+    "includes": {},
+    "engineDependencies": {},
+    "preserve": {},
+    "postProcess": true
+  }
+}
